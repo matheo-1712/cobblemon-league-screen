@@ -158,7 +158,8 @@ object PokemonModels {
                 pose.translate(placement.x, placement.y, z - measure.minZ * scale * depth)
                 pose.scale(scale, -scale, -scale * depth)
                 pose.mulPose(rotation)
-                val buffer = buffers.getBuffer(RenderType.entityCutout(texture))
+                // Le rendu « cutout » n'a pas de transparence : un calque à demi opaque passe en translucide.
+                val buffer = buffers.getBuffer(if (argb ushr 24 < 255) RenderType.entityTranslucent(texture) else RenderType.entityCutout(texture))
                 model.withLayerContext(buffers, state, VaryingModelRepository.getLayers(species, state)) {
                     model.render(context, pose, buffer, light, OverlayTexture.NO_OVERLAY, argb)
                 }

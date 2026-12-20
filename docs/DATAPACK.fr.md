@@ -4,6 +4,8 @@
 
 Un thème décide de ce que l'écran de ligue affiche : les couleurs, la place des Pokémon, les portraits des dresseurs, les images et les textes. Les thèmes se chargent avec un **data pack**, et le mod en contient déjà un, la **Couronne**.
 
+> **Sans écrire de JSON :** l'[éditeur de thèmes en ligne](https://matheo-1712.github.io/cobblemon-league-screen/) dessine l'écran sur un mur et exporte le data pack tout prêt.
+
 Un thème ajouté par data pack apparaît dans l'onglet **Thème** du terminal d'inscription : accroupis-toi et fais un clic droit sur le terminal.
 
 ## Structure du data pack

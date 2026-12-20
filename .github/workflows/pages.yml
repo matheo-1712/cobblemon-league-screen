@@ -1,0 +1,49 @@
+# Publishes the online theme editor (editor/) on GitHub Pages, with the mod's own textures,
+# translations and shipped themes copied into res/.
+
+name: pages
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'editor/**'
+      - 'src/main/resources/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v6
+      - name: assemble the site
+        run: |
+          resources=src/main/resources
+          mkdir -p _site/res
+          cp -r editor/. _site/
+          rm -f _site/serve.py
+          cp -r "$resources/assets/cobblemon-league-screen/textures" _site/res/textures
+          cp -r "$resources/assets/cobblemon-league-screen/lang" _site/res/lang
+          cp -r "$resources/data/cobblemon-league-screen/leaguescreen/themes" _site/res/themes
+      - name: setup pages
+        uses: actions/configure-pages@v5
+      - name: upload the site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

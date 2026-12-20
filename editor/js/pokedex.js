@@ -1,0 +1,76 @@
+// Les Pokémon de l'équipe de test : des rendus des datapacks Cobblemon Solstice et Cobblemon RLM
+// (assets/preview/pokemon/). `facing` : le côté vers lequel regarde l'image ('front' : de face,
+// jamais retournée) ; `height` : la taille du Pokédex en mètres (estimée pour les Pokémon inventés).
+
+export const PACKS = {
+  solstice: { name: 'Cobblemon Solstice', url: 'https://github.com/L-Antre-des-Loutres/cobblemon-solstice' },
+  rlm: { name: 'Cobblemon RLM', url: 'https://github.com/L-Antre-des-Loutres/Cobblemon-RLM' },
+};
+
+export const POKEDEX = [
+  { id: 'turtwig', pack: 'solstice', fr: 'Tortipouss', en: 'Turtwig', facing: 'left', height: 0.4 },
+  { id: 'grotle', pack: 'solstice', fr: 'Boskara', en: 'Grotle', facing: 'left', height: 1.1 },
+  { id: 'torterra', pack: 'solstice', fr: 'Torterra', en: 'Torterra', facing: 'left', height: 2.2 },
+  { id: 'popplio', pack: 'solstice', fr: 'Otaquin', en: 'Popplio', facing: 'left', height: 0.4 },
+  { id: 'brionne', pack: 'solstice', fr: 'Otarlette', en: 'Brionne', facing: 'left', height: 0.6 },
+  { id: 'primarina', pack: 'solstice', fr: 'Oratoria', en: 'Primarina', facing: 'right', height: 1.8 },
+  { id: 'archen', pack: 'solstice', fr: 'Arkéapti', en: 'Archen', facing: 'left', height: 0.5 },
+  { id: 'archeops', pack: 'solstice', fr: 'Aéroptéryx', en: 'Archeops', facing: 'left', height: 1.4 },
+  { id: 'ampharos-rlm', pack: 'rlm', fr: 'Pharamp', en: 'Ampharos', facing: 'front', height: 1.4 },
+  { id: 'ampharos-rlm_mega', pack: 'rlm', fr: 'Méga-Pharamp', en: 'Mega Ampharos', facing: 'front', height: 1.4 },
+  { id: 'aphelis', pack: 'rlm', fr: 'Aphelis', en: 'Aphelis', facing: 'right', height: 0.8 },
+  { id: 'apheos', pack: 'rlm', fr: 'Apheos', en: 'Apheos', facing: 'right', height: 0.4 },
+  { id: 'axew-rlm', pack: 'rlm', fr: 'Coupenotte', en: 'Axew', facing: 'left', height: 0.6 },
+  { id: 'bayleef-rlm', pack: 'rlm', fr: 'Macronium', en: 'Bayleef', facing: 'right', height: 1.2 },
+  { id: 'blastoise-rlm', pack: 'rlm', fr: 'Tortank', en: 'Blastoise', facing: 'right', height: 1.6 },
+  { id: 'braixen-rlm', pack: 'rlm', fr: 'Roussil', en: 'Braixen', facing: 'right', height: 1.0 },
+  { id: 'chikorita-rlm', pack: 'rlm', fr: 'Germignon', en: 'Chikorita', facing: 'front', height: 0.9 },
+  { id: 'delphox-rlm', pack: 'rlm', fr: 'Goupelin', en: 'Delphox', facing: 'right', height: 1.5 },
+  { id: 'empoleon-rlm', pack: 'rlm', fr: 'Pingoléon', en: 'Empoleon', facing: 'front', height: 1.7 },
+  { id: 'fennekin-rlm', pack: 'rlm', fr: 'Feunnec', en: 'Fennekin', facing: 'right', height: 0.4 },
+  { id: 'flaaffy-rlm', pack: 'rlm', fr: 'Lainergie', en: 'Flaaffy', facing: 'front', height: 0.8 },
+  { id: 'flammiko', pack: 'rlm', fr: 'Flammiko', en: 'Flammiko', facing: 'front', height: 0.6 },
+  { id: 'flammiko_mega', pack: 'rlm', fr: 'Méga-Flammiko', en: 'Mega Flammiko', facing: 'front', height: 0.8 },
+  { id: 'fraxure-rlm', pack: 'rlm', fr: 'Incisache', en: 'Fraxure', facing: 'front', height: 1.0 },
+  { id: 'galama', pack: 'rlm', fr: 'Galama', en: 'Galama', facing: 'front', height: 1.0 },
+  { id: 'haxorus-rlm', pack: 'rlm', fr: 'Tranchodon', en: 'Haxorus', facing: 'front', height: 1.8 },
+  { id: 'kotora', pack: 'rlm', fr: 'Kotora', en: 'Kotora', facing: 'front', height: 0.6 },
+  { id: 'luxio-rlm', pack: 'rlm', fr: 'Luxio', en: 'Luxio', facing: 'front', height: 0.9 },
+  { id: 'luxray-rlm', pack: 'rlm', fr: 'Luxray', en: 'Luxray', facing: 'front', height: 1.4 },
+  { id: 'mareep-rlm', pack: 'rlm', fr: 'Wattouat', en: 'Mareep', facing: 'right', height: 0.6 },
+  { id: 'mawile-dragon', pack: 'rlm', fr: 'Mysdibule Dragon', en: 'Dragon Mawile', facing: 'front', height: 0.6 },
+  { id: 'mawile-dragon_mega', pack: 'rlm', fr: 'Méga-Mysdibule Dragon', en: 'Mega Dragon Mawile', facing: 'front', height: 1.0 },
+  { id: 'mawile-poison', pack: 'rlm', fr: 'Mysdibule Poison', en: 'Poison Mawile', facing: 'front', height: 0.6 },
+  { id: 'mawile-poison_mega', pack: 'rlm', fr: 'Méga-Mysdibule Poison', en: 'Mega Poison Mawile', facing: 'front', height: 1.0 },
+  { id: 'meganium-rlm', pack: 'rlm', fr: 'Méganium', en: 'Meganium', facing: 'right', height: 1.8 },
+  { id: 'nincada-rlm', pack: 'rlm', fr: 'Ningale', en: 'Nincada', facing: 'right', height: 0.5 },
+  { id: 'ninjask-rlm', pack: 'rlm', fr: 'Ninjask', en: 'Ninjask', facing: 'right', height: 0.8 },
+  { id: 'nosepass-rlm', pack: 'rlm', fr: 'Tarinor', en: 'Nosepass', facing: 'left', height: 1.0 },
+  { id: 'piplup-rlm', pack: 'rlm', fr: 'Tiplouf', en: 'Piplup', facing: 'front', height: 0.4 },
+  { id: 'prinplup-rlm', pack: 'rlm', fr: 'Prinplouf', en: 'Prinplup', facing: 'front', height: 0.8 },
+  { id: 'probopass-rlm', pack: 'rlm', fr: 'Tarinorme', en: 'Probopass', facing: 'front', height: 1.4 },
+  { id: 'rineshell', pack: 'rlm', fr: 'Rhinécaille', en: 'Rineshell', facing: 'right', height: 0.9 },
+  { id: 'shedinja-rlm', pack: 'rlm', fr: 'Munja', en: 'Shedinja', facing: 'left', height: 0.8 },
+  { id: 'shinx-rlm', pack: 'rlm', fr: 'Lixy', en: 'Shinx', facing: 'front', height: 0.5 },
+  { id: 'smowile', pack: 'rlm', fr: 'Minibule', en: 'Smowile', facing: 'front', height: 0.4 },
+  { id: 'spiritomb-rlm', pack: 'rlm', fr: 'Spiritomb', en: 'Spiritomb', facing: 'front', height: 1.0 },
+  { id: 'squirtle-rlm', pack: 'rlm', fr: 'Carapuce', en: 'Squirtle', facing: 'right', height: 0.5 },
+  { id: 'sunflora-ciel', pack: 'rlm', fr: 'Héliatronc Ciel', en: 'Sky Sunflora', facing: 'right', height: 0.8 },
+  { id: 'sunflora-ocean', pack: 'rlm', fr: 'Héliatronc Océan', en: 'Ocean Sunflora', facing: 'right', height: 0.8 },
+  { id: 'sunflora-volcan', pack: 'rlm', fr: 'Héliatronc Volcan', en: 'Volcano Sunflora', facing: 'front', height: 0.8 },
+  { id: 'tinywone', pack: 'rlm', fr: 'Ptimek', en: 'Tinywone', facing: 'right', height: 0.5 },
+  { id: 'togekiss-rlm', pack: 'rlm', fr: 'Togekiss', en: 'Togekiss', facing: 'right', height: 1.5 },
+  { id: 'togepi-rlm', pack: 'rlm', fr: 'Togepi', en: 'Togepi', facing: 'front', height: 0.3 },
+  { id: 'togetic-rlm', pack: 'rlm', fr: 'Togetic', en: 'Togetic', facing: 'front', height: 0.6 },
+  { id: 'wamek', pack: 'rlm', fr: 'Guerriek', en: 'Wamek', facing: 'front', height: 1.5 },
+  { id: 'wamek_mega', pack: 'rlm', fr: 'Méga-Guerriek', en: 'Mega Wamek', facing: 'front', height: 1.6 },
+  { id: 'wartortle-rlm', pack: 'rlm', fr: 'Carabaffe', en: 'Wartortle', facing: 'right', height: 1.0 },
+];
+
+export const species = (id) => POKEDEX.find((p) => p.id === id) || null;
+export const pokemonUrl = (sp) => `assets/preview/pokemon/${sp.pack === 'rlm' ? 'rlm/' : ''}${sp.id}.png`;
+
+export const DEFAULT_TEAMS = {
+  left: ['turtwig', 'popplio', 'piplup-rlm', 'grotle', 'fennekin-rlm', 'archeops'],
+  right: ['torterra', 'primarina', 'blastoise-rlm', 'luxray-rlm', 'togekiss-rlm', 'wamek'],
+};
