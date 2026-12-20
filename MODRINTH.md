@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/logo-plain.png" alt="Cobblemon League Screen Logo"/>
 
+<a href="https://matheo-1712.github.io/cobblemon-league-screen/"><img src="https://img.shields.io/badge/%C3%89diteur%20de%20th%C3%A8mes-Ouvrir%20en%20ligne-ffb347?style=for-the-badge" alt="Ouvrir l'éditeur de thèmes en ligne"/></a>
+
 Cobblemon League Screen is an open source Minecraft mod which adds a screen to Cobblemon that follows the battle, like in anime league battles.
 
 ## Features

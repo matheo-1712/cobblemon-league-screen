@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/logo-plain.png" alt="Logo Cobblemon League Screen"/>
 
+<a href="https://matheo-1712.github.io/cobblemon-league-screen/"><img src="https://img.shields.io/badge/%C3%89diteur%20de%20th%C3%A8mes-Ouvrir%20en%20ligne-ffb347?style=for-the-badge" alt="Ouvrir l'éditeur de thèmes en ligne"/></a>
+
 Cobblemon League Screen est un mod Minecraft open source qui ajoute un écran qui suit le combat comme dans les combats de ligue de l'anime à Cobblemon.
 
 ## Fonctionnalités
@@ -61,6 +63,8 @@ Pour changer de thème, accroupis-toi et fais un clic droit sur le terminal d'in
 ## Éditeur en ligne
 
 Crée ton thème sans écrire une ligne de JSON avec l'**[éditeur de thèmes](https://matheo-1712.github.io/cobblemon-league-screen/)** : place les dresseurs, les cases et les images directement sur le mur, vois la scène en direct et la victoire, puis exporte un data pack (`.zip`) ou un mod tout-en-un (`.jar`).
+
+<a href="https://matheo-1712.github.io/cobblemon-league-screen/"><img src="https://img.shields.io/badge/%C3%89diteur%20de%20th%C3%A8mes-Ouvrir%20en%20ligne-ffb347?style=for-the-badge" alt="Ouvrir l'éditeur de thèmes en ligne"/></a>
 
 ## Datapack
 
