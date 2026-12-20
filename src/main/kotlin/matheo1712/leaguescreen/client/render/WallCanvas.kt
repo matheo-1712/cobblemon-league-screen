@@ -64,6 +64,9 @@ class WallCanvas(val pose: PoseStack, val buffers: MultiBufferSource) {
      * [cy], aligné selon [align], réduit s'il dépasse [width].
      */
     fun text(text: Component, x: Float, width: Float, cy: Float, height: Float, argb: Int, align: Align, z: Float) {
+        // La police du jeu rend opaque un texte d'opacité presque nulle (moins de 4 sur 255) : on ne
+        // le dessine pas, comme il paraît dans l'éditeur.
+        if (argb ushr 24 < 4) return
         val font = Minecraft.getInstance().font
         val textWidth = font.width(text).coerceAtLeast(1)
         var scale = height / font.lineHeight

@@ -98,6 +98,7 @@ object ThemePainter {
                         // Comme les Pokémon : le camp de droite se tourne en miroir de celui de gauche.
                         if (side == SideRef.RIGHT) -layer.yaw else layer.yaw,
                         layer.pitch,
+                        layer.alpha,
                     )
                 }
                 is SlotLayer -> slot(layer, box, z)

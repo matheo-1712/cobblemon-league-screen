@@ -48,11 +48,11 @@ object FigurePainter {
      * Dessine le dresseur dans [box] : centré, les pieds sur le bas du cadre, aussi grand que le
      * cadre le permet. [yaw] le tourne sur lui-même, en degrés ; [pitch] incline sa tête
      * (positif : il baisse les yeux), pour que deux dresseurs placés à des hauteurs différentes
-     * se regardent.
+     * se regardent. [alpha] est l'opacité du calque : sous 1, le modèle est dessiné translucide.
      */
-    fun draw(canvas: WallCanvas, skin: ResourceLocation, slimArms: Boolean, box: Frame, yaw: Float, pitch: Float, z: Float) {
+    fun draw(canvas: WallCanvas, skin: ResourceLocation, slimArms: Boolean, box: Frame, yaw: Float, pitch: Float, z: Float, alpha: Float = 1f) {
         val scale = min(box.height / HEIGHT, box.width / WIDTH)
-        if (scale <= 0f) return
+        if (scale <= 0f || alpha <= 0f) return
         val model = if (slimArms) slim else wide
 
         val pose = canvas.pose
@@ -66,13 +66,14 @@ object FigurePainter {
         // y et z. Deux retournements : les faces gardent leur orientation.
         pose.scale(1f, -1f, -1f)
         pose.translate(0f, -FEET, 0f)
-        val buffer = canvas.buffers.getBuffer(RenderType.entityCutoutNoCull(skin))
+        // Le rendu « cutout » n'a pas de transparence : la couleur du sommet y est opaque ou jetée.
+        val buffer = canvas.buffers.getBuffer(if (alpha < 1f) RenderType.entityTranslucent(skin) else RenderType.entityCutoutNoCull(skin))
         // Le modèle est partagé : la tête est inclinée le temps de ce dessin, puis remise droite.
         val tilt = Math.toRadians(pitch.toDouble()).toFloat()
         model.head.xRot = tilt
         model.hat.xRot = tilt
         try {
-            model.renderToBuffer(pose, buffer, WallCanvas.LIGHT, OverlayTexture.NO_OVERLAY, Colors.WHITE)
+            model.renderToBuffer(pose, buffer, WallCanvas.LIGHT, OverlayTexture.NO_OVERLAY, Colors.fade(Colors.WHITE, alpha))
         } finally {
             model.head.xRot = 0f
             model.hat.xRot = 0f

@@ -31,10 +31,11 @@ object PortraitPainter {
      * @param figure le dresseur en entier, en 3D, plutôt que son buste à plat
      * @param yaw la rotation de la figure, en degrés ; positive, elle se tourne vers la droite
      * @param pitch l'inclinaison de sa tête, en degrés ; positive, elle baisse les yeux
+     * @param alpha l'opacité du calque (0 à 1) ; [frame] et [fill] l'ont déjà, le skin la reçoit ici
      */
     fun paint(
         canvas: WallCanvas, portrait: Portrait, box: Frame, border: Float, frame: Int, fill: Int, z: Float,
-        figure: Boolean = false, yaw: Float = 0f, pitch: Float = 0f,
+        figure: Boolean = false, yaw: Float = 0f, pitch: Float = 0f, alpha: Float = 1f,
     ) {
         val inner = Frame(box.x + border, box.y + border, box.width - 2 * border, box.height - 2 * border)
         if (inner.width <= 0f || inner.height <= 0f) {
@@ -55,13 +56,13 @@ object PortraitPainter {
         val side = min(inner.width, inner.height)
         val skin = skinOf(portrait)
         if (figure && skin != null) {
-            FigurePainter.draw(canvas, skin, slimOf(portrait), inner, yaw, pitch, z + ThemeGeometry.SUB_STEP)
+            FigurePainter.draw(canvas, skin, slimOf(portrait), inner, yaw, pitch, z + ThemeGeometry.SUB_STEP, alpha)
             return
         }
         if (skin == null) {
-            canvas.texture(SILHOUETTE, cx, cy, side * 0.9f, side * 0.9f, Colors.withAlpha(frame, 0.85f), z + ThemeGeometry.SUB_STEP)
+            canvas.texture(SILHOUETTE, cx, cy, side * 0.9f, side * 0.9f, Colors.withAlpha(frame, 0.85f * alpha), z + ThemeGeometry.SUB_STEP)
         } else {
-            bust(canvas, skin, cx, cy, side, z + ThemeGeometry.SUB_STEP)
+            bust(canvas, skin, cx, cy, side, z + ThemeGeometry.SUB_STEP, Colors.fade(Colors.WHITE, alpha))
         }
     }
 
@@ -99,7 +100,7 @@ object PortraitPainter {
      * Tête et buste vus de face, dans un carré de 16 × 16 « pixels de skin » : la tête en haut,
      * le torse et le haut des bras en dessous, coupés au bord du cadre.
      */
-    private fun bust(canvas: WallCanvas, skin: ResourceLocation, cx: Float, cy: Float, side: Float, z: Float) {
+    private fun bust(canvas: WallCanvas, skin: ResourceLocation, cx: Float, cy: Float, side: Float, z: Float, argb: Int) {
         val px = side / 16f
         val left = cx - side / 2
         val top = cy + side / 2
@@ -110,7 +111,7 @@ object PortraitPainter {
                 skin,
                 left + (gx + w / 2) * px, top - (gy + h / 2) * px, w * px, h * px,
                 // Quatre couches (torse, veste, tête, cheveux) : 4 × SUB_STEP reste sous le calque suivant.
-                Colors.WHITE, z + layer * ThemeGeometry.SUB_STEP,
+                argb, z + layer * ThemeGeometry.SUB_STEP,
                 u / 64f, v / 64f, (u + w) / 64f, (v + h) / 64f,
             )
         }
