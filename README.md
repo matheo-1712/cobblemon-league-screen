@@ -58,6 +58,10 @@ Pour changer de thème, accroupis-toi et fais un clic droit sur le terminal d'in
 
 </details>
 
+## Éditeur en ligne
+
+Crée ton thème sans écrire une ligne de JSON avec l'**[éditeur de thèmes](https://matheo-1712.github.io/cobblemon-league-screen/)** : place les dresseurs, les cases et les images directement sur le mur, vois la scène en direct et la victoire, puis exporte un data pack (`.zip`) ou un mod tout-en-un (`.jar`).
+
 ## Datapack
 
 Tu peux créer tes propres thèmes d'écran avec un data pack : couleurs, place des Pokémon, portraits des dresseurs, images et textes. Tout est expliqué dans le [guide des data packs](docs/DATAPACK.fr.md).

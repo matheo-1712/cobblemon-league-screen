@@ -4,6 +4,8 @@
 
 A theme decides what the league screen shows: colors, where the Pokémon go, trainer portraits, images and texts. Themes are loaded with a **data pack**, and the mod already ships one: **Crown** (`couronne`).
 
+> **No JSON needed:** the [online theme editor](https://matheo-1712.github.io/cobblemon-league-screen/) draws the screen on a wall and exports a ready-made data pack.
+
 A theme added by a data pack shows up in the **Theme** tab of the registration terminal: sneak and right-click the terminal.
 
 ## Data pack structure
