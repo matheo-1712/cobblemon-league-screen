@@ -187,8 +187,15 @@ function runValidate() {
 
 // ================================================================ vue (zoom, déplacement)
 
+// Le décor couvre toujours toute la fenêtre : on ne dézoome ni ne glisse au-delà de ses bords.
+const minScale = (r) => Math.max(r.width / SCENE.w, r.height / SCENE.h);
+
 function applyView(animate) {
   const v = app.view;
+  const r = stage.getBoundingClientRect();
+  v.s = Math.max(v.s, minScale(r));
+  v.tx = clamp(v.tx, r.width - SCENE.w * v.s, 0);
+  v.ty = clamp(v.ty, r.height - SCENE.h * v.s, 0);
   sceneEl.style.transition = animate ? 'transform .5s cubic-bezier(.2,.8,.2,1)' : 'none';
   sceneEl.style.transform = `translate(${v.tx}px, ${v.ty}px) scale(${v.s})`;
   sceneEl.style.setProperty('--s', v.s);
@@ -213,14 +220,12 @@ function fit(mode, animate = true) {
   const r = stage.getBoundingClientRect();
   const a = availRect();
   if (mode === 'wall') {
-    v.s = Math.min(a.w / WALL.w, a.h / WALL.h) * 0.96;
-    v.tx = a.x + a.w / 2 - (WALL.x + WALL.w / 2) * v.s;
-    v.ty = a.y + a.h / 2 - (WALL.y + WALL.h / 2) * v.s;
+    v.s = Math.max(Math.min(a.w / WALL.w, a.h / WALL.h) * 0.96, minScale(r));
   } else {
-    v.s = Math.max(r.width / SCENE.w, r.height / SCENE.h);
-    v.tx = clamp(a.x + a.w / 2 - (WALL.x + WALL.w / 2) * v.s, r.width - SCENE.w * v.s, 0);
-    v.ty = clamp(a.y + a.h / 2 - (WALL.y + WALL.h / 2) * v.s, r.height - SCENE.h * v.s, 0);
+    v.s = minScale(r);
   }
+  v.tx = a.x + a.w / 2 - (WALL.x + WALL.w / 2) * v.s;
+  v.ty = a.y + a.h / 2 - (WALL.y + WALL.h / 2) * v.s;
   v.mode = mode;
   applyView(animate);
 }
@@ -230,7 +235,7 @@ function zoomAt(factor, cx, cy) {
   const r = stage.getBoundingClientRect();
   const mx = cx - r.left;
   const my = cy - r.top;
-  const s = clamp(v.s * factor, 0.15, 12);
+  const s = clamp(v.s * factor, minScale(r), 12);
   v.tx = mx - ((mx - v.tx) * s) / v.s;
   v.ty = my - ((my - v.ty) * s) / v.s;
   v.s = s;
