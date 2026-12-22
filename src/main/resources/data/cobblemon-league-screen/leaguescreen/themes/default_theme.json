@@ -20,7 +20,7 @@
   "slots": {
     "empty": [
       {
-        "image": "cobblemon-league-screen:textures/board/kalos-ring.png",
+        "image": "cobblemon-league-screen:textures/board/kalos-cell.png",
         "color": "@side",
         "alpha": 0.35
       }
@@ -82,34 +82,28 @@
     {
       "type": "portrait",
       "side": "left",
-      "style": "bust",
+      "style": "figure",
       "frame": "#00000000",
       "fill": "#00000000",
       "border": 0,
       "x": 50,
-      "y": -45,
+      "y": -23,
       "w": 440,
-      "h": 440
-    },
-    {
-      "type": "image",
-      "image": "cobblemon-league-screen:textures/board/kalos-fade.png",
-      "x": 40,
-      "y": 295,
-      "w": 460,
-      "h": 112
+      "h": 440,
+      "yaw": 40
     },
     {
       "type": "portrait",
       "side": "right",
-      "style": "bust",
+      "style": "figure",
       "frame": "#00000000",
       "fill": "#00000000",
       "border": 0,
       "x": 1110,
-      "y": 486,
+      "y": 476,
       "w": 440,
-      "h": 440
+      "h": 440,
+      "yaw": 40
     },
     {
       "type": "image",
@@ -126,14 +120,6 @@
       "y": -48,
       "w": 532,
       "h": 468
-    },
-    {
-      "type": "image",
-      "image": "cobblemon-league-screen:textures/board/paint_vs.png",
-      "x": 585,
-      "y": 273,
-      "w": 431,
-      "h": 355
     },
     {
       "type": "slot",
@@ -297,11 +283,12 @@
     },
     {
       "type": "image",
-      "image": "cobblemon-league-screen:textures/board/kalos-fade.png",
-      "x": 1100,
-      "y": 844,
-      "w": 460,
-      "h": 112
+      "image": "cobblemon-league-screen:textures/board/vs-color.png",
+      "color": "@accent",
+      "x": 656,
+      "y": 348,
+      "w": 258,
+      "h": 205
     }
   ],
   "victory": [
