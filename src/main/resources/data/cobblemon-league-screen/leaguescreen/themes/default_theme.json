@@ -7,9 +7,9 @@
   "background": "#07131F",
   "victoryBackground": "@side",
   "colors": {
-    "left": "#2F6BE0",
-    "right": "#E0303E",
-    "accent": "#FFD23F"
+    "left": "#8080FF",
+    "right": "#FF8080",
+    "accent": "#FFFFFF"
   },
   "pokemon": {
     "fit": 0.7,
@@ -80,14 +80,6 @@
   },
   "live": [
     {
-      "type": "image",
-      "image": "cobblemon-league-screen:textures/board/background-kalos.png",
-      "x": 0,
-      "y": 0,
-      "w": 1600,
-      "h": 900
-    },
-    {
       "type": "portrait",
       "side": "left",
       "style": "bust",
@@ -95,7 +87,7 @@
       "fill": "#00000000",
       "border": 0,
       "x": 50,
-      "y": 30,
+      "y": -45,
       "w": 440,
       "h": 440
     },
@@ -103,7 +95,7 @@
       "type": "image",
       "image": "cobblemon-league-screen:textures/board/kalos-fade.png",
       "x": 40,
-      "y": 360,
+      "y": 295,
       "w": 460,
       "h": 112
     },
@@ -115,7 +107,7 @@
       "fill": "#00000000",
       "border": 0,
       "x": 1110,
-      "y": 460,
+      "y": 486,
       "w": 440,
       "h": 440
     },
@@ -123,7 +115,7 @@
       "type": "image",
       "image": "cobblemon-league-screen:textures/board/kalos-panel-red.png",
       "x": 4,
-      "y": 422,
+      "y": 479,
       "w": 532,
       "h": 468
     },
@@ -131,13 +123,13 @@
       "type": "image",
       "image": "cobblemon-league-screen:textures/board/kalos-panel-blue.png",
       "x": 1064,
-      "y": 10,
+      "y": -48,
       "w": 532,
       "h": 468
     },
     {
       "type": "image",
-      "image": "cobblemon-league-screen:textures/board/vs-kalos.png",
+      "image": "cobblemon-league-screen:textures/board/paint_vs.png",
       "x": 585,
       "y": 273,
       "w": 431,
@@ -290,7 +282,7 @@
       "side": "left",
       "yaw": -30,
       "x": 1165,
-      "y": 74,
+      "y": 11,
       "w": 330,
       "h": 350
     },
@@ -299,9 +291,17 @@
       "side": "right",
       "yaw": -30,
       "x": 105,
-      "y": 486,
+      "y": 538,
       "w": 330,
       "h": 350
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-fade.png",
+      "x": 1100,
+      "y": 844,
+      "w": 460,
+      "h": 112
     }
   ],
   "victory": [
