@@ -7,7 +7,7 @@ export const STATES = ['empty', 'hidden', 'bench', 'active', 'fainted'];
 export const TYPES = ['fill', 'image', 'text', 'name', 'portrait', 'slot', 'active'];
 export const POKE_BALL = 'cobblemon:textures/item/poke_balls/poke_ball.png';
 export const BUILTIN = [
-  'circle', 'ring', 'halo', 'paint_border', 'paint_border2', 'paint_vs', 'vs-mc',
+  'circle', 'ring', 'halo', 'paint_border', 'paint_border2', 'paint_vs', 'vs-mc', 'vs-color',
   'background-couronne-theme', 'background-soleil-lune',
   'background-kalos', 'kalos-victory', 'vs-kalos', 'kalos-panel-blue', 'kalos-panel-red',
   'kalos-cell', 'kalos-ring', 'kalos-glow', 'kalos-plate', 'kalos-fade',
