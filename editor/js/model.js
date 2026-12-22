@@ -9,8 +9,10 @@ export const POKE_BALL = 'cobblemon:textures/item/poke_balls/poke_ball.png';
 export const BUILTIN = [
   'circle', 'ring', 'halo', 'paint_border', 'paint_border2', 'paint_vs', 'vs-mc',
   'background-couronne-theme', 'background-soleil-lune',
+  'background-kalos', 'kalos-victory', 'vs-kalos', 'kalos-panel-blue', 'kalos-panel-red',
+  'kalos-cell', 'kalos-ring', 'kalos-glow', 'kalos-plate', 'kalos-fade',
 ].map((f) => `${MOD}:textures/board/${f}.png`);
-export const TEMPLATES = ['couronne', 'glace_feu', 'soleil_lune'];
+export const TEMPLATES = ['couronne', 'glace_feu', 'soleil_lune', 'default_theme'];
 export const DEFAULT_POKEMON = { fit: 0.68, yaw: 35, depth: 0.15, fainted: '#595959' };
 export const WHITE = [255, 255, 255, 255];
 

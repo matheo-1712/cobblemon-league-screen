@@ -1,627 +1,387 @@
 {
+  "name": "theme.cobblemon-league-screen.default",
   "canvas": [
     1600,
-    1000
+    900
   ],
-  "background": "#101820",
-  "victoryBackground": "@side:0.45",
+  "background": "#07131F",
+  "victoryBackground": "@side",
   "colors": {
-    "left": "#2E86DE",
-    "right": "#FF4242",
-    "accent": "#FFFFFF"
+    "left": "#2F6BE0",
+    "right": "#E0303E",
+    "accent": "#FFD23F"
+  },
+  "pokemon": {
+    "fit": 0.7,
+    "yaw": 35,
+    "depth": 0.15,
+    "fainted": "#5A5A5A"
+  },
+  "slots": {
+    "empty": [
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-ring.png",
+        "color": "@side",
+        "alpha": 0.35
+      }
+    ],
+    "hidden": [
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-cell.png",
+        "color": "@side",
+        "alpha": 0.8
+      },
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-ring.png",
+        "color": "@side"
+      },
+      {
+        "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
+        "scale": 0.6
+      }
+    ],
+    "bench": [
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-cell.png",
+        "color": "@side",
+        "alpha": 0.8
+      },
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-ring.png",
+        "color": "@side"
+      }
+    ],
+    "active": [
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-glow.png",
+        "color": "@accent",
+        "scale": 1.3
+      },
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-cell.png",
+        "color": "@side"
+      },
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-ring.png",
+        "color": "@accent"
+      }
+    ],
+    "fainted": [
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-cell.png",
+        "color": "#9A9CA6",
+        "alpha": 0.9
+      },
+      {
+        "image": "cobblemon-league-screen:textures/board/kalos-ring.png",
+        "color": "@side"
+      }
+    ]
   },
   "live": [
     {
-      "type": "fill",
-      "color": "@left:0.3",
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/background-kalos.png",
       "x": 0,
       "y": 0,
-      "w": 800,
-      "h": 1000
-    },
-    {
-      "type": "fill",
-      "color": "@right:0.3",
-      "x": 800,
-      "y": 0,
-      "w": 800,
-      "h": 1000
+      "w": 1600,
+      "h": 900
     },
     {
       "type": "portrait",
       "side": "left",
-      "style": "figure",
+      "style": "bust",
       "frame": "#00000000",
       "fill": "#00000000",
       "border": 0,
-      "yaw": 40,
+      "x": 50,
+      "y": 30,
+      "w": 440,
+      "h": 440
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-fade.png",
       "x": 40,
-      "y": 150,
-      "w": 300,
-      "h": 560
-    },
-    {
-      "type": "name",
-      "side": "left",
-      "x": -10,
-      "y": 730,
-      "w": 400,
-      "h": 56
+      "y": 360,
+      "w": 460,
+      "h": 112
     },
     {
       "type": "portrait",
       "side": "right",
-      "style": "figure",
+      "style": "bust",
       "frame": "#00000000",
       "fill": "#00000000",
       "border": 0,
-      "yaw": 40,
-      "x": 1260,
-      "y": 150,
-      "w": 300,
-      "h": 560
+      "x": 1110,
+      "y": 460,
+      "w": 440,
+      "h": 440
     },
     {
-      "type": "name",
-      "side": "right",
-      "x": 1208,
-      "y": 730,
-      "w": 400,
-      "h": 56
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-panel-red.png",
+      "x": 4,
+      "y": 422,
+      "w": 532,
+      "h": 468
     },
     {
-      "type": "text",
-      "value": "VS",
-      "color": "@accent",
-      "x": 650,
-      "y": 400,
-      "w": 300,
-      "h": 150
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-panel-blue.png",
+      "x": 1064,
+      "y": 10,
+      "w": 532,
+      "h": 468
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/vs-kalos.png",
+      "x": 585,
+      "y": 273,
+      "w": 431,
+      "h": 355
     },
     {
       "type": "slot",
       "side": "left",
       "index": 1,
-      "x": 40,
-      "y": 880,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 490,
+      "y": 16,
+      "w": 129,
+      "h": 129
+    },
+    {
+      "type": "slot",
+      "side": "left",
+      "index": 2,
+      "x": 582,
+      "y": 68,
+      "w": 129,
+      "h": 129
+    },
+    {
+      "type": "slot",
+      "side": "left",
+      "index": 3,
+      "x": 674,
+      "y": 16,
+      "w": 129,
+      "h": 129
+    },
+    {
+      "type": "slot",
+      "side": "left",
+      "index": 4,
+      "x": 765,
+      "y": 68,
+      "w": 129,
+      "h": 129
+    },
+    {
+      "type": "slot",
+      "side": "left",
+      "index": 5,
+      "x": 856,
+      "y": 16,
+      "w": 129,
+      "h": 129
+    },
+    {
+      "type": "slot",
+      "side": "left",
+      "index": 6,
+      "x": 948,
+      "y": 68,
+      "w": 129,
+      "h": 129
     },
     {
       "type": "slot",
       "side": "right",
       "index": 1,
-      "x": 944,
-      "y": 24,
-      "w": 96,
-      "h": 96
-    },
-    {
-      "type": "slot",
-      "side": "left",
-      "index": 2,
-      "x": 144,
-      "y": 880,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 522,
+      "y": 756,
+      "w": 129,
+      "h": 129
     },
     {
       "type": "slot",
       "side": "right",
       "index": 2,
-      "x": 1048,
-      "y": 24,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
-    },
-    {
-      "type": "slot",
-      "side": "left",
-      "index": 3,
-      "x": 248,
-      "y": 880,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 614,
+      "y": 702,
+      "w": 129,
+      "h": 129
     },
     {
       "type": "slot",
       "side": "right",
       "index": 3,
-      "x": 1152,
-      "y": 24,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
-    },
-    {
-      "type": "slot",
-      "side": "left",
-      "index": 4,
-      "x": 352,
-      "y": 880,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 706,
+      "y": 756,
+      "w": 129,
+      "h": 129
     },
     {
       "type": "slot",
       "side": "right",
       "index": 4,
-      "x": 1256,
-      "y": 24,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
-    },
-    {
-      "type": "slot",
-      "side": "left",
-      "index": 5,
-      "x": 456,
-      "y": 880,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 797,
+      "y": 702,
+      "w": 129,
+      "h": 129
     },
     {
       "type": "slot",
       "side": "right",
       "index": 5,
-      "x": 1360,
-      "y": 24,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
-    },
-    {
-      "type": "slot",
-      "side": "left",
-      "index": 6,
-      "x": 560,
-      "y": 880,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 888,
+      "y": 756,
+      "w": 129,
+      "h": 129
     },
     {
       "type": "slot",
       "side": "right",
       "index": 6,
-      "x": 1464,
-      "y": 24,
-      "w": 96,
-      "h": 96,
-      "style": {
-        "empty": [],
-        "hidden": [
-          {
-            "image": "cobblemon:textures/item/poke_balls/poke_ball.png",
-            "scale": 0.62
-          }
-        ],
-        "bench": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "active": [
-          {
-            "image": "cobblemon-league-screen:textures/board/halo.png",
-            "color": "#FFFFFF",
-            "scale": 1.6
-          },
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.35
-          }
-        ],
-        "fainted": [
-          {
-            "image": "cobblemon-league-screen:textures/board/circle.png",
-            "color": "#000000",
-            "alpha": 0.55
-          }
-        ]
-      }
+      "x": 980,
+      "y": 702,
+      "w": 129,
+      "h": 129
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-plate.png",
+      "color": "@left",
+      "x": 595,
+      "y": 206,
+      "w": 380,
+      "h": 56
+    },
+    {
+      "type": "name",
+      "side": "left",
+      "x": 625,
+      "y": 211,
+      "w": 320,
+      "h": 46
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-plate.png",
+      "color": "@right",
+      "x": 625,
+      "y": 640,
+      "w": 380,
+      "h": 56
+    },
+    {
+      "type": "name",
+      "side": "right",
+      "x": 655,
+      "y": 645,
+      "w": 320,
+      "h": 46
     },
     {
       "type": "active",
       "side": "left",
-      "fit": 1,
-      "x": 352,
-      "y": 562,
-      "w": 300,
-      "h": 168,
-      "block": 273.2
+      "yaw": -30,
+      "x": 1165,
+      "y": 74,
+      "w": 330,
+      "h": 350
     },
     {
       "type": "active",
       "side": "right",
-      "fit": 1,
-      "x": 960,
-      "y": 458,
-      "w": 300,
-      "h": 300,
-      "block": 273.2
+      "yaw": -30,
+      "x": 105,
+      "y": 486,
+      "w": 330,
+      "h": 350
     }
   ],
   "victory": [
     {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-victory.png",
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 900
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/circle.png",
+      "color": "#000000",
+      "alpha": 0.3,
+      "x": 530,
+      "y": 602,
+      "w": 190,
+      "h": 40
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/circle.png",
+      "color": "#000000",
+      "alpha": 0.3,
+      "x": 810,
+      "y": 600,
+      "w": 260,
+      "h": 44
+    },
+    {
       "type": "portrait",
       "side": "winner",
       "style": "figure",
       "frame": "#00000000",
       "fill": "#00000000",
       "border": 0,
-      "x": 650,
-      "y": 90,
-      "w": 300,
-      "h": 560
+      "yaw": 20,
+      "x": 490,
+      "y": 80,
+      "w": 270,
+      "h": 542
+    },
+    {
+      "type": "active",
+      "side": "winner",
+      "yaw": 20,
+      "block": 250,
+      "x": 750,
+      "y": 130,
+      "w": 380,
+      "h": 492
+    },
+    {
+      "type": "image",
+      "image": "cobblemon-league-screen:textures/board/kalos-plate.png",
+      "color": "#101A33",
+      "alpha": 0.85,
+      "x": 440,
+      "y": 652,
+      "w": 720,
+      "h": 76
     },
     {
       "type": "name",
       "side": "winner",
-      "x": 350,
-      "y": 670,
-      "w": 900,
-      "h": 70
+      "x": 490,
+      "y": 660,
+      "w": 620,
+      "h": 60
     },
     {
       "type": "text",
       "value": "board.cobblemon-league-screen.victory",
       "color": "@accent",
-      "x": 200,
-      "y": 760,
-      "w": 1200,
-      "h": 120
+      "x": 440,
+      "y": 742,
+      "w": 720,
+      "h": 110
     }
-  ],
-  "name": "theme.cobblemon-league-screen.default"
+  ]
 }
