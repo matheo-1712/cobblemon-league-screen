@@ -143,7 +143,7 @@ function placeholder(ctx, box, label) {
  * Le Pokémon `id` ajusté dans `box`, tourné vers le centre de l'écran (vers la droite pour le camp
  * de gauche). `height` (pixels) : sa taille du Pokédex, quand le calque en demande une.
  */
-function drawPokemon(ctx, id, side, box, { bottom = false, color, editing, metres = 0 } = {}) {
+function drawPokemon(ctx, id, side, box, { bottom = false, color, editing, metres = 0, away = false } = {}) {
   if (box.w <= 0 || box.h <= 0) return;
   const sp = species(id);
   const img = sp && loadImage(pokemonUrl(sp));
@@ -156,7 +156,8 @@ function drawPokemon(ctx, id, side, box, { bottom = false, color, editing, metre
     const hh = Math.min(box.h, sp.height * metres);
     b = { x: box.x, y: box.y + box.h - hh, w: box.w, h: hh };
   }
-  const toward = side === 'right' ? 'left' : 'right';
+  // Un yaw négatif tourne le Pokémon vers l'extérieur, comme en jeu.
+  const toward = (side === 'right') !== away ? 'left' : 'right';
   drawFitted(ctx, img, b, { bottom, mirror: sp.facing === (toward === 'right' ? 'left' : 'right'), color });
 }
 
@@ -394,7 +395,7 @@ export function renderWall(ctx, W, H, opts) {
         const hh = box.h * fit;
         const metres = typeof layer.block === 'number' && layer.block > 0 ? layer.block * unit : 0;
         drawPokemon(ctx, sim.team?.[side]?.[index], side, { x: cx - w / 2, y: box.y + box.h - hh, w, h: hh },
-          { bottom: true, color: [Math.trunc(255 * alpha), 255, 255, 255], editing, metres });
+          { bottom: true, color: [Math.trunc(255 * alpha), 255, 255, 255], editing, metres, away: (typeof layer.yaw === 'number' ? layer.yaw : eff.pokemon.yaw) < 0 });
         break;
       }
       default:

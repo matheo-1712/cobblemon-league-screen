@@ -1,5 +1,6 @@
 package matheo1712.leaguescreen.client.render
 
+import C_SHADER_BRIGHTNESS
 import com.mojang.blaze3d.vertex.PoseStack
 import com.mojang.math.Axis
 import matheo1712.leaguescreen.block.ScreenBlockEntity
@@ -47,11 +48,12 @@ class ScreenWallRenderer(context: BlockEntityRendererProvider.Context) : BlockEn
         val w = wall.width.toFloat()
         val h = wall.height.toFloat()
         val z = ThemeGeometry.BACKGROUND_Z
+        val tint = if (shadersActive()) DIMMED else Colors.WHITE
         // La texture a son origine en bas à gauche, comme le repère du mur.
-        consumer.addVertex(matrix, 0f, 0f, z).setColor(Colors.WHITE).setUv(0f, 0f).setLight(WallCanvas.LIGHT)
-        consumer.addVertex(matrix, w, 0f, z).setColor(Colors.WHITE).setUv(1f, 0f).setLight(WallCanvas.LIGHT)
-        consumer.addVertex(matrix, w, h, z).setColor(Colors.WHITE).setUv(1f, 1f).setLight(WallCanvas.LIGHT)
-        consumer.addVertex(matrix, 0f, h, z).setColor(Colors.WHITE).setUv(0f, 1f).setLight(WallCanvas.LIGHT)
+        consumer.addVertex(matrix, 0f, 0f, z).setColor(tint).setUv(0f, 0f).setLight(WallCanvas.LIGHT)
+        consumer.addVertex(matrix, w, 0f, z).setColor(tint).setUv(1f, 0f).setLight(WallCanvas.LIGHT)
+        consumer.addVertex(matrix, w, h, z).setColor(tint).setUv(1f, 1f).setLight(WallCanvas.LIGHT)
+        consumer.addVertex(matrix, 0f, h, z).setColor(tint).setUv(0f, 1f).setLight(WallCanvas.LIGHT)
         poseStack.popPose()
     }
 
@@ -59,4 +61,12 @@ class ScreenWallRenderer(context: BlockEntityRendererProvider.Context) : BlockEn
     override fun shouldRenderOffScreen(blockEntity: ScreenBlockEntity): Boolean = true
 
     override fun getViewDistance(): Int = 96
+
+    companion object {
+        /** Un pack de shaders est-il actif ? Fourni par Iris s'il est installé. */
+        var shadersActive: () -> Boolean = { false }
+
+        /** La teinte du mur avec un pack de shaders (voir [C_SHADER_BRIGHTNESS]). */
+        private val DIMMED = Colors.gray(C_SHADER_BRIGHTNESS)
+    }
 }

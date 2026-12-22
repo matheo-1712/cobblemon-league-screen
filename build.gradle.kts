@@ -55,6 +55,7 @@ dependencies {
     // Optionnel : compilation seulement, jamais embarqué ni exigé. À charger par réflexion
     // (ou derrière FabricLoader.isModLoaded) quand le mod est présent.
     modCompileOnly("maven.modrinth:khlinTrc:${providers.gradleProperty("cobblemon_trainers_version").get()}")
+    modCompileOnly("maven.modrinth:iris:${providers.gradleProperty("iris_version").get()}")
 
     // Jeu de développement seulement (runClient) : jamais embarqué ni publié comme dépendance.
     // Cobblemon Trainers, pour voir les skins des dresseurs ; Sodium et Iris, pour tester le mur

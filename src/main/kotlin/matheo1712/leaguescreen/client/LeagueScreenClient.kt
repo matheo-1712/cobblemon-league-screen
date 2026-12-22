@@ -40,6 +40,7 @@ object LeagueScreenClient : ClientModInitializer {
             context.client().setScreen(ThemeMenuScreen(payload.terminal, current, payload.arena, payload.facing, payload.walls))
         }
         linkTrainerSkins()
+        linkIris()
         ClientTickEvents.END_CLIENT_TICK.register { BakedWalls.flush() }
         ClientTickEvents.END_CLIENT_TICK.register { client ->
             val level = client.level ?: return@register
@@ -62,6 +63,17 @@ object LeagueScreenClient : ClientModInitializer {
             PortraitPainter.trainerSkin = { id -> find.invoke(null, id) as ResourceLocation? }
         } catch (e: Throwable) {
             LeagueScreen.LOGGER.warn("Cobblemon Trainers skins unavailable, using default silhouettes", e)
+        }
+    }
+
+    /** Dit au mur quand un pack de shaders est actif, si Iris est installé. Par réflexion, comme ci-dessus. */
+    private fun linkIris() {
+        if (!FabricLoader.getInstance().isModLoaded("iris")) return
+        try {
+            val active = Class.forName("matheo1712.leaguescreen.client.compat.IrisShaders").getMethod("active")
+            ScreenWallRenderer.shadersActive = { active.invoke(null) as Boolean }
+        } catch (e: Throwable) {
+            LeagueScreen.LOGGER.warn("Iris API unavailable, the screen will not be dimmed with shaders", e)
         }
     }
 }

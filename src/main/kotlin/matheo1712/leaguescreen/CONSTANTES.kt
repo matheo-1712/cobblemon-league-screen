@@ -68,6 +68,17 @@ const val C_DEFAULT_THEME_ID = "cobblemon-league-screen:default_theme"
 
 /**
  * ------------------
+ * Shader pack rules
+ * ------------------
+ */
+/**
+ * Luminosité du mur (0 à 1) quand un pack de shaders est actif. Le mur est à pleine lumière pour se
+ * lire de nuit ; un pack y ajoute le soleil et un halo, et les couleurs claires viraient au blanc.
+ */
+const val C_SHADER_BRIGHTNESS = 0.6f
+
+/**
+ * ------------------
  * Color rules
  * ------------------
  */
