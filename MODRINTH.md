@@ -40,7 +40,14 @@ Download the latest version from the [releases](https://github.com/matheo-1712/c
 To change theme, sneak and right-click the registration terminal, then open the **Theme** tab.
 
 <details>
-<summary><b>Ice & Fire</b> (default)</summary>
+<summary><b>Default theme</b></summary>
+
+<img src="https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-default.png" alt="Default theme"/>
+
+</details>
+
+<details>
+<summary><b>Ice & Fire</b></summary>
 
 <img src="https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-ice_fire.png" alt="Ice & Fire theme background"/>
 

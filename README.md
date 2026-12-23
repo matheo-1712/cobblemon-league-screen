@@ -40,7 +40,14 @@ Télécharge la dernière version depuis les [releases](https://github.com/mathe
 Pour changer de thème, accroupis-toi et fais un clic droit sur le terminal d'inscription, puis ouvre l'onglet **Thème**.
 
 <details>
-<summary><b>Glace & Feu</b> (par défaut)</summary>
+<summary><b>Thème par défaut</b></summary>
+
+<img src="https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-default.png" alt="Thème par défaut"/>
+
+</details>
+
+<details>
+<summary><b>Glace & Feu</b></summary>
 
 <img src="https://raw.githubusercontent.com/matheo-1712/cobblemon-league-screen/refs/heads/master/media/theme-ice_fire.png" alt="Fond du thème Glace & Feu"/>
 
