@@ -2,7 +2,7 @@
   "name": "theme.cobblemon-league-screen.default",
   "canvas": [
     1600,
-    900
+    1000
   ],
   "background": "#07131F",
   "victoryBackground": "@side",
@@ -87,7 +87,7 @@
       "fill": "#00000000",
       "border": 0,
       "x": 50,
-      "y": -23,
+      "y": 27,
       "w": 440,
       "h": 440,
       "yaw": 40
@@ -100,7 +100,7 @@
       "fill": "#00000000",
       "border": 0,
       "x": 1110,
-      "y": 476,
+      "y": 526,
       "w": 440,
       "h": 440,
       "yaw": 40
@@ -109,7 +109,7 @@
       "type": "image",
       "image": "cobblemon-league-screen:textures/board/kalos-panel-red.png",
       "x": 4,
-      "y": 479,
+      "y": 529,
       "w": 532,
       "h": 468
     },
@@ -117,7 +117,7 @@
       "type": "image",
       "image": "cobblemon-league-screen:textures/board/kalos-panel-blue.png",
       "x": 1064,
-      "y": -48,
+      "y": 2,
       "w": 532,
       "h": 468
     },
@@ -126,7 +126,7 @@
       "side": "left",
       "index": 1,
       "x": 490,
-      "y": 16,
+      "y": 66,
       "w": 129,
       "h": 129
     },
@@ -135,7 +135,7 @@
       "side": "left",
       "index": 2,
       "x": 582,
-      "y": 68,
+      "y": 118,
       "w": 129,
       "h": 129
     },
@@ -144,7 +144,7 @@
       "side": "left",
       "index": 3,
       "x": 674,
-      "y": 16,
+      "y": 66,
       "w": 129,
       "h": 129
     },
@@ -153,7 +153,7 @@
       "side": "left",
       "index": 4,
       "x": 765,
-      "y": 68,
+      "y": 118,
       "w": 129,
       "h": 129
     },
@@ -162,7 +162,7 @@
       "side": "left",
       "index": 5,
       "x": 856,
-      "y": 16,
+      "y": 66,
       "w": 129,
       "h": 129
     },
@@ -171,7 +171,7 @@
       "side": "left",
       "index": 6,
       "x": 948,
-      "y": 68,
+      "y": 118,
       "w": 129,
       "h": 129
     },
@@ -180,7 +180,7 @@
       "side": "right",
       "index": 1,
       "x": 522,
-      "y": 756,
+      "y": 806,
       "w": 129,
       "h": 129
     },
@@ -189,7 +189,7 @@
       "side": "right",
       "index": 2,
       "x": 614,
-      "y": 702,
+      "y": 752,
       "w": 129,
       "h": 129
     },
@@ -198,7 +198,7 @@
       "side": "right",
       "index": 3,
       "x": 706,
-      "y": 756,
+      "y": 806,
       "w": 129,
       "h": 129
     },
@@ -207,7 +207,7 @@
       "side": "right",
       "index": 4,
       "x": 797,
-      "y": 702,
+      "y": 752,
       "w": 129,
       "h": 129
     },
@@ -216,7 +216,7 @@
       "side": "right",
       "index": 5,
       "x": 888,
-      "y": 756,
+      "y": 806,
       "w": 129,
       "h": 129
     },
@@ -225,7 +225,7 @@
       "side": "right",
       "index": 6,
       "x": 980,
-      "y": 702,
+      "y": 752,
       "w": 129,
       "h": 129
     },
@@ -234,7 +234,7 @@
       "image": "cobblemon-league-screen:textures/board/kalos-plate.png",
       "color": "@left",
       "x": 595,
-      "y": 206,
+      "y": 256,
       "w": 380,
       "h": 56
     },
@@ -242,7 +242,7 @@
       "type": "name",
       "side": "left",
       "x": 625,
-      "y": 211,
+      "y": 261,
       "w": 320,
       "h": 46
     },
@@ -251,7 +251,7 @@
       "image": "cobblemon-league-screen:textures/board/kalos-plate.png",
       "color": "@right",
       "x": 625,
-      "y": 640,
+      "y": 690,
       "w": 380,
       "h": 56
     },
@@ -259,7 +259,7 @@
       "type": "name",
       "side": "right",
       "x": 655,
-      "y": 645,
+      "y": 695,
       "w": 320,
       "h": 46
     },
@@ -268,7 +268,7 @@
       "side": "left",
       "yaw": -30,
       "x": 1165,
-      "y": 11,
+      "y": 61,
       "w": 330,
       "h": 350
     },
@@ -277,7 +277,7 @@
       "side": "right",
       "yaw": -30,
       "x": 105,
-      "y": 538,
+      "y": 588,
       "w": 330,
       "h": 350
     },
@@ -286,7 +286,7 @@
       "image": "cobblemon-league-screen:textures/board/vs-color.png",
       "color": "@accent",
       "x": 656,
-      "y": 348,
+      "y": 398,
       "w": 258,
       "h": 205
     }
@@ -296,7 +296,7 @@
       "type": "image",
       "image": "cobblemon-league-screen:textures/board/kalos-victory.png",
       "x": 0,
-      "y": 0,
+      "y": 50,
       "w": 1600,
       "h": 900
     },
@@ -306,7 +306,7 @@
       "color": "#000000",
       "alpha": 0.3,
       "x": 530,
-      "y": 602,
+      "y": 652,
       "w": 190,
       "h": 40
     },
@@ -316,7 +316,7 @@
       "color": "#000000",
       "alpha": 0.3,
       "x": 810,
-      "y": 600,
+      "y": 650,
       "w": 260,
       "h": 44
     },
@@ -329,7 +329,7 @@
       "border": 0,
       "yaw": 20,
       "x": 490,
-      "y": 80,
+      "y": 130,
       "w": 270,
       "h": 542
     },
@@ -339,7 +339,7 @@
       "yaw": 20,
       "block": 250,
       "x": 750,
-      "y": 130,
+      "y": 180,
       "w": 380,
       "h": 492
     },
@@ -349,7 +349,7 @@
       "color": "#101A33",
       "alpha": 0.85,
       "x": 440,
-      "y": 652,
+      "y": 702,
       "w": 720,
       "h": 76
     },
@@ -357,7 +357,7 @@
       "type": "name",
       "side": "winner",
       "x": 490,
-      "y": 660,
+      "y": 710,
       "w": 620,
       "h": 60
     },
@@ -366,7 +366,7 @@
       "value": "board.cobblemon-league-screen.victory",
       "color": "@accent",
       "x": 440,
-      "y": 742,
+      "y": 792,
       "w": 720,
       "h": 110
     }
