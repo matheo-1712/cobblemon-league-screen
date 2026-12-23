@@ -175,6 +175,8 @@ object BakedWalls {
         // Pas de brouillard dans la texture : il s'applique déjà au mur, là où il est dans le monde.
         val fogStart = RenderSystem.getShaderFogStart()
         RenderSystem.setShaderFogStart(Float.MAX_VALUE)
+        // Sans cela, les modèles 3D garderaient l'éclairage du dernier rendu, trop sombre vu de face.
+        ModelLight.apply()
 
         try {
             ThemePainter.paint(PoseStack(), buffers, width, height, board, theme, 0f)
